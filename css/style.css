@@ -1,0 +1,20 @@
+/* Base look & feel */
+body.index-page {
+  background: linear-gradient(180deg,#000080 0%,#0042c7 40%,#7db6ff 80%,#ffffff 100%);
+  min-height: 100vh;
+}
+.card-usuario-gradiente {
+  height:130px;border-radius:16px;background:linear-gradient(135deg,#0d6efd,#69a6ff);
+  color:#fff;display:flex;justify-content:center;align-items:center;transition:.25s;border:none;
+  box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+.card-usuario-gradiente:hover{ transform:translateY(-4px); box-shadow:0 12px 24px rgba(0,0,0,.30); }
+.card-disciplina{ background:#e8f1ff;border-radius:14px;transition:.22s;cursor:default;padding:18px; }
+.card-disciplina:hover{ background:#dce9ff; box-shadow:0 8px 18px rgba(0,0,0,.12); }
+.table-primary{ background:#d9e8ff !important;font-weight:600;border-bottom:1px solid #bcd3ff; }
+.table-hover tbody tr:hover{ background:#f1f5ff !important; transition:.25s; }
+.card-comunicado{ background:#fff;border-radius:14px;transition:.22s;cursor:default;padding:20px; }
+.card-comunicado:hover{ transform:translateY(-3px); box-shadow:0 6px 14px rgba(0,0,0,.12); }
+.alert{ border-radius:10px;font-size:14px; }
+.fade-in{ animation:fadeIn .6s ease; }
+@keyframes fadeIn{ from{opacity:0;transform:translateY(8px);} to{opacity:1;transform:translateY(0);} }
